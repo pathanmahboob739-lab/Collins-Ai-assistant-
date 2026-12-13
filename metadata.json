@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Calling Assistant",
+  "description": "A futuristic bilingual Hindi and English AI Smart Calling Assistant Android prototype with number selection, customizable AI responses, live voice simulation, privacy disclosure, and telephony compatibility guidance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mahboob_bg">#060816</color>
+    <color name="mahboob_surface">#0F162E</color>
+    <color name="mahboob_blue">#3B82F6</color>
+    <color name="mahboob_purple">#8B5CF6</color>
+    <color name="mahboob_text">#F1F5FF</color>
+</resources>
